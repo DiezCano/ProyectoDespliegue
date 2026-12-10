@@ -1,18 +1,8 @@
-/**
- * Calcula medias academicas y convierte notas numericas en calificaciones textuales.
- */
 public class CalculadorNotas {
 
-    /**
-     * Calcula la media aritmetica de un array de notas.
-     *
-     * @param notas array de calificaciones entre 0 y 10
-     * @return media aritmetica calculada
-     * @throws IllegalArgumentException si el array es nulo o esta vacio
-     */
     public double calcularMedia(double[] notas) {
         if (notas == null || notas.length == 0) {
-            throw new IllegalArgumentException("La lista de notas no puede estar vacia");
+            throw new IllegalArgumentException("El array de notas no puede estar vacío.");
         }
 
         double suma = 0.0;
@@ -22,20 +12,14 @@ public class CalculadorNotas {
         return suma / notas.length;
     }
 
-    /**
-     * Devuelve la calificacion textual correspondiente a una nota media.
-     *
-     * @param media nota media entre 0 y 10
-     * @return "Suspenso", "Aprobado", "Notable" o "Sobresaliente"
-     */
-    public String obtenerCalificacion(double media) {
-        if (media < 5.0) {
+    public String obtenerCalificacion(double nota) {
+        if (nota < 5.0) {
             return "Suspenso";
         }
-        if (media < 7.0) {
+        if (nota < 7.0) {
             return "Aprobado";
         }
-        if (media < 9.0) {
+        if (nota < 9.0) {
             return "Notable";
         }
         return "Sobresaliente";

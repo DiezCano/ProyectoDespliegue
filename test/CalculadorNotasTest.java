@@ -2,6 +2,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+
 class CalculadorNotasTest {
 
     private final CalculadorNotas calculador = new CalculadorNotas();
@@ -18,7 +19,6 @@ class CalculadorNotasTest {
     void calcularMediaConArrayVacioLanzaExcepcion() {
         assertThrows(IllegalArgumentException.class, () -> calculador.calcularMedia(new double[]{}));
     }
-
 
     @Test
     void obtenerCalificacionEnLimiteDeCincoEsAprobado() {
