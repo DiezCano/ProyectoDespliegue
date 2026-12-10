@@ -29,8 +29,8 @@ public class CalculadorNotas {
      * @return "Suspenso", "Aprobado", "Notable" o "Sobresaliente"
      */
     public String obtenerCalificacion(double media) {
-        if (media <= 5.0) {
-            return "Suspenso"; // Fallo intencionado: un 5.0 exacto debe ser Aprobado
+        if (media < 5.0) {
+            return "Suspenso";
         }
         if (media < 7.0) {
             return "Aprobado";

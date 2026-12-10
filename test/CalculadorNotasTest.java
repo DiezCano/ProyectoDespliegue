@@ -19,6 +19,7 @@ class CalculadorNotasTest {
         assertThrows(IllegalArgumentException.class, () -> calculador.calcularMedia(new double[]{}));
     }
 
+
     @Test
     void obtenerCalificacionEnLimiteDeCincoEsAprobado() {
         assertEquals("Suspenso", calculador.obtenerCalificacion(4.99));
