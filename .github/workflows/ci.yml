@@ -2,9 +2,9 @@ name: Java CI
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, feature/nombre2Boletin ]
   pull_request:
-    branches: [ master ]
+    branches: [ master, feature/nombre2Boletin ]
 
 jobs:
   build-and-test:
